@@ -1,0 +1,440 @@
+* {
+  font-family: 'Arial', sans-serif !important;
+  font-size: 14 px !important;
+  line-height: 1.2;
+}
+
+.current {
+  background: #fde5ec !important;
+  color: #f27c9e !important;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: #853540 !important;
+}
+
+#header {
+  background-image: url("https://static.vecteezy.com/system/resources/previews/005/421/775/non_2x/beautifull-cherry-blossom-background-free-vector.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#header .primary {
+  background: #f79bc4;
+  box-shadow: none;
+}
+
+#greeting {
+  background: rgba(247, 155, 196, 1);
+  color: #feedf5 !important;
+}
+
+#header .menu,
+#small_login,
+#header .dropdown:hover .current+.menu {
+  background: linear-gradient(360deg, rgba(247, 155, 196, 1) 0%, rgba(254, 237, 245, 1) 100%);
+  box-shadow: none;
+  filter: none;
+}
+
+#search .button,
+#header .logo,
+#header .icon {
+  display: none;
+}
+
+#header .heading a,
+#greeting img.icon {
+  visibility: hidden;
+}
+
+#header h1.heading a::before {
+  color: #feedf5;
+  content: " archiveofourown ";
+  visibility: visible;
+  font-family: 'Brush Script MT', cursive;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px #853540;
+}
+
+#header h1.heading a:hover::before {
+  color: #f27c9e;
+  text-shadow: 2px 2px 5px #feedf5;
+}
+
+body,
+#outer,
+#inner {
+  background: linear-gradient(360deg, rgba(247, 155, 196, 1) 0%, rgba(254, 237, 245, 1) 100%);
+}
+
+fieldset {
+  background: #f79bc4;
+  border: none;
+  box-shadow: none;
+  color: #853540 !important;
+}
+
+a {
+  color: #853540 !important;
+}
+
+a:hover {
+  background: #fde5ec !important;
+  color: #f27c9e !important;
+}
+
+.listbox {
+  background-image: url("https://static.vecteezy.com/system/resources/previews/005/421/775/non_2x/beautifull-cherry-blossom-background-free-vector.jpg");
+  background-repeat: repeat;
+  box-shadow: none;
+}
+
+ol.index.group,
+ul.index.group {
+  background: #feedf5;
+  box-shadow: none;
+}
+
+ul.tags li.warnings,
+ul.tags li.relationships,
+ul.tags li.characters,
+ul.tags li.freeforms {
+  float: left !important;
+  margin: 0;
+  padding: 2px;
+}
+
+li.warnings + li.relationships,
+li.relationships + li.characters,
+li.characters + li.freeforms,
+li.warnings + li.characters,
+li.warnings + li.freeforms,
+li.relationships + li.freeforms {
+  clear: left;
+}
+
+li.warnings a {
+  background-color: #f79bc4;
+  border-radius: 5px;
+  margin: 2px;
+  padding: 3px;
+}
+
+li.relationships a {
+  background-color: #f7c2da;
+  border-radius: 5px;
+  margin: 2px;
+  padding: 3px;
+}
+
+li.characters a {
+  background-color: #ffdaeb;
+  border-radius: 5px;
+  margin: 2px;
+  padding: 3px;
+}
+
+li.freeforms a {
+  background-color: #fee5cb;
+  border-radius: 5px;
+  margin: 2px;
+  padding: 3px;
+}
+
+ul.tags li.warnings:first-child:before {
+  content: "⚠️: ";
+}
+
+li.warnings + li.relationships:before {
+  content: "💕: ";
+}
+
+li.relationships + li.characters:before {
+  content: "👤: ";
+}
+
+li.characters + li.freeforms:before {
+  content: "❔: ";
+}
+
+.commas li:after {
+  content: "";
+}
+
+dl.stats dt {
+  display: none;
+}
+
+.skins .header dl.stats dt {
+  display: inline-block;
+}
+
+dl.stats dd.words::before {
+  content: "✍️";
+}
+
+dl.stats dd.chapters::before {
+  content: "📄";
+}
+
+dl.stats dd.collections::before {
+  content: "🗂️";
+}
+
+dl.stats dd.comments::before {
+  content: "💬";
+}
+
+dl.stats dd.kudos::before {
+  content: "❤️";
+}
+
+dl.stats dd.bookmarks::before {
+  content: "🔖";
+}
+
+dl.stats dd.hits::before {
+  content: "👀";
+}
+
+#dashboard.region.own {
+  background: linear-gradient(360deg, rgba(247, 155, 196, 1) 0%, rgba(254, 237, 245, 1) 100%);
+  border: none;
+}
+
+p.kudos {
+  background-image: url("https://static.vecteezy.com/system/resources/previews/005/421/775/non_2x/beautifull-cherry-blossom-background-free-vector.jpg");
+  background-size: cover;
+}
+
+#footer {
+  background-image: url("https://static.vecteezy.com/system/resources/previews/005/421/775/non_2x/beautifull-cherry-blossom-background-free-vector.jpg");
+  background-repeat: none;
+  background-size: cover;
+  border-left: none;
+  border-top: 5px solid #feedf5;
+}
+
+li.module.group h4 {
+  color: #853540 !important;
+  font-weight: bold;
+}
+
+.actions a,
+.actions a:link,
+.action,
+.action:link,
+button,
+.current,
+.actions label {
+  border: none;
+  background-image: none;
+  box-shadow: none;
+  -webkit-appearance: none;
+}
+
+.actions input,
+input[type="submit"],
+textarea {
+  border: 1px solid;
+  background-image: none;
+  box-shadow: none;
+  -webkit-appearance: none;
+}
+
+input {
+  width: 96%;
+  border: 1px solid;
+  background-image: none;
+  box-shadow: none;
+}
+
+form.search input[type="text"] {
+  border-top-color: initial;
+}
+
+.actions a:hover,
+a:hover,
+.actions input:hover,
+#dashboard a:hover,
+.actions a:focus,
+.actions input:focus,
+#dashboard a:focus,
+.actions a:active,
+.current,
+a.current,
+.current a:visited,
+.actions a:hover,
+.actions input:hover,
+#dashboard a:hover,
+.actions a:focus,
+.actions input:focus,
+#dashboard a:focus,
+.actions a:active,
+.current,
+a.current,
+.current a:visited,
+#dashboard .current,
+.actions a:active,
+#outer .current,
+#header .current,
+a.current,
+.current a:visited,
+span.unread,
+.replied,
+span.claimed,
+dl.index dd,
+.own,
+.draft,
+.draft .unread,
+.child,
+.unwrangled,
+.unreviewed,
+.ui-sortable li:hover,
+#header .primary .menu .current {
+  border-color: initial;
+  box-shadow: none !important;
+}
+
+#header .primary,
+.group.listbox,
+fieldset fieldset.listbox,
+#main li.blurb,
+.wrapper,
+#dashboard .secondary,
+.secondary,
+form blockquote.userstuff,
+.thread .comment,
+.toggled form,
+#header .primary,
+.listbox .index,
+form .notice,
+form ul.notes,
+form.verbose legend,
+.verbose form legend,
+span.question,
+fieldset,
+form dl,
+fieldset dl dl,
+fieldset fieldset fieldset,
+fieldset fieldset dl dl,
+dd.hideme,
+form blockquote.userstuff,
+.delete a,
+span.delete,
+#header ul.primary {
+  box-shadow: none;
+}
+
+.notice,
+.comment_notice,
+ul.notes,
+.caution,
+.error,
+.comment_error,
+.alert.flash,
+.actions a:hover,
+.actions input:hover,
+.actions a:focus,
+.actions input:focus,
+label.action:hover,
+.action:hover,
+.action:focus,
+.notice,
+.comment_notice,
+ul.notes,
+.caution,
+.error,
+.comment_error,
+.alert.flash,
+.actions a:hover,
+.actions input:hover,
+.actions a:focus,
+.actions input:focus,
+label.action:hover,
+.action:hover,
+.action:focus {
+  border: none;
+  box-shadow: none;
+}
+
+.listbox .index,
+.dashboard .listbox .index,
+form .notice,
+form ul.notes,
+form.verbose legend,
+.verbose form legend,
+.actions a,
+.actions a:link,
+.action,
+.action:link,
+input[type="submit"],
+button,
+.current,
+.actions label {
+  border: none;
+  border-bottom: none;
+  background-image: none;
+  box-shadow: none;
+}
+
+button,
+.actions a,
+.actions a:link,
+.action,
+input[type="submit"],
+.actions a:visited {
+  background-color: #f79bc4;
+  color: #feedf5;
+}
+
+button:hover,
+.actions a:hover,
+.action:hover,
+input[type="submit"]:hover {
+  background-color: #fde5ec;
+  color: #f27c9e;
+}
+
+::selection {
+  color: #feedf5;
+  background: #f27c9e;
+}
+
+::-moz-selection {
+  color: #feedf5;
+  background: #f27c9e;
+}
+
+.social.module {
+  display: none;
+}
+
+h4.viewed.heading {
+  background: #f79bc4;
+  color: #feedf5;
+}
+
+.caution {
+  background: #f27c9e;
+  border: none;
+}
+
+.caution.notice {
+  background: #f27c9e;
+  border: none;
+}
+
+.flash.notice {
+  background: #f27c9e;
+  color: #853540;
+}
+
+a.tag[href*=“Incest”] {
+  background-color: #fee5cb !important;
+  color: #fee5cb !important;
+}
